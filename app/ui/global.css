@@ -1,3 +1,9 @@
+
+/*
+  This is the global CSS file based on Tailwind CSS.
+  Any styles you add here will be applied to the entire app.
+*/
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
